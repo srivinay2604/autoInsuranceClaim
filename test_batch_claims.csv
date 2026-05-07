@@ -1,0 +1,21 @@
+description,claim_amount,incident_type
+"Rear-ended at traffic light, minor bumper damage, no injuries reported",3500,Vehicle Accident
+"Severe front-end collision on highway, airbags deployed, driver sustained whiplash injury",25000,Vehicle Accident
+"Vehicle stolen from parking lot overnight, no witnesses, police report filed",18000,Theft
+"House fire caused by electrical fault, extensive damage to kitchen and living room",45000,Fire
+"Hail storm damaged roof and windows, multiple dents on vehicle in driveway",12000,Natural Disaster
+"Single vehicle accident, hit guardrail on wet road, moderate damage to passenger side",8500,Vehicle Accident
+"Slip and fall in grocery store, injured back and shoulder, medical treatment required",15000,Personal Injury
+"Total loss - vehicle submerged in flood waters, engine completely destroyed",32000,Natural Disaster
+"Minor fender bender in parking lot, small scratch on door, other driver left scene",1200,Vehicle Accident
+"Burglary - electronics and jewelry stolen, broken window, police investigation ongoing",9500,Theft
+"Multi-vehicle pileup on interstate, significant damage to front and rear, hospitalized",55000,Vehicle Accident
+"Tree fell on house during storm, damaged roof structure and bedroom, emergency repairs needed",28000,Property Damage
+"Hit and run accident, side mirror broken, paint scratches, no witnesses available",2800,Vehicle Accident
+"Kitchen fire from unattended stove, smoke damage throughout apartment, temporary relocation needed",22000,Fire
+"Vandalism to vehicle, keyed paint, slashed tires, broken windows, occurred overnight",6500,Property Damage
+"Serious accident with injuries, multiple fractures, ambulance transport, ongoing medical care",75000,Personal Injury
+"Minor collision backing out of driveway, small dent in bumper, no injuries",1800,Vehicle Accident
+"Water damage from burst pipe, flooded basement, damaged furniture and appliances",14000,Property Damage
+"Vehicle theft recovered but stripped, missing wheels, stereo, and interior parts",11000,Theft
+"Tornado damage to property, roof torn off, structural damage, total loss declared",95000,Natural Disaster

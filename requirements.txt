@@ -1,0 +1,30 @@
+# Core ML and Data Science
+pandas>=1.3.0
+numpy>=1.21.0
+scikit-learn>=1.0.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+xgboost>=1.5.0
+shap>=0.40.0
+joblib>=1.1.0
+scipy>=1.7.0
+optuna>=2.10.0
+
+# Image Processing
+opencv-python>=4.5.0
+Pillow>=8.3.0
+
+# Streamlit App Dependencies
+streamlit>=1.28.0
+plotly>=5.0.0
+
+# Additional UI/UX packages
+streamlit-option-menu>=0.3.0
+
+# Note: PyTorch and related packages are installed in gpu_venv
+# Use: gpu_venv\Scripts\activate to activate the environment with correct torch versions
+
+# Optional packages for enhanced features
+# textstat>=0.7.0  # For text readability analysis
+# nltk>=3.7.0      # For advanced NLP features
+

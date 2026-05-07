@@ -1,0 +1,20 @@
+{
+  "ensemble_methods": {
+    "majority_voting": {
+      "train": {
+        "precision": 0.2506527415143603,
+        "recall": 0.5549132947976878,
+        "f1": 0.34532374100719426,
+        "roc_auc": 0.5051606322185783,
+        "pr_auc": 0.24909053864380687,
+        "confusion_matrix": [
+          [
+            240,
+            287
+          ],
+          [
+            77,
+            96
+          ]
+        ],
+        "ensemble_prob": 
